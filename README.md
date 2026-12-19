@@ -6,7 +6,7 @@
 
 ## 下载
 
-[下载通用预览 ZIP](xiaolan-companion-preview.zip)，解压后可读取 `companion.json` 和 `assets/`。仓库是私有的，目标 AI 需要获得读取权限，或由你把 ZIP 作为附件发给它。
+[下载通用预览 ZIP](xiaolan-companion-preview.zip)，解压后可读取 `companion.json` 和 `assets/`。如果目标 AI 无法访问 GitHub，可把 ZIP 作为附件发给它。
 
 ## 发给另一个 AI
 
@@ -17,3 +17,7 @@
 - 只能聊天：可以发出素材，但不会改变界面外观。
 
 归档不包含原始拍摄照片、不透明的失败草稿、账号资料或访问凭据。
+
+## 许可
+
+原创技能说明和配置采用 [MIT 许可](LICENSE)。角色图像和动画不在该许可范围内；公开预览不表示授予第三方角色或品牌的权利。
