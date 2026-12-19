@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "name": "小蓝",
+  "badge_text": "Claude",
+  "avatar": "assets/avatar.png",
+  "animations": {
+    "idle": {
+      "path": "assets/animations/idle.gif",
+      "frames": 6,
+      "durations_ms": [
+        280,
+        110,
+        110,
+        140,
+        140,
+        320
+      ]
+    },
+    "running-right": {
+      "path": "assets/animations/running-right.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    "running-left": {
+      "path": "assets/animations/running-left.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    "waving": {
+      "path": "assets/animations/waving.gif",
+      "frames": 4,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    "jumping": {
+      "path": "assets/animations/jumping.gif",
+      "frames": 5,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        280
+      ]
+    },
+    "failed": {
+      "path": "assets/animations/failed.gif",
+      "frames": 8,
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        240
+      ]
+    },
+    "waiting": {
+      "path": "assets/animations/waiting.gif",
+      "frames": 6,
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        260
+      ]
+    },
+    "running": {
+      "path": "assets/animations/running.gif",
+      "frames": 6,
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ]
+    },
+    "review": {
+      "path": "assets/animations/review.gif",
+      "frames": 6,
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        280
+      ]
+    }
+  },
+  "native_chatgpt_work": {
+    "status": "not_ready",
+    "asset": null,
+    "reason": "Final transparent 16-direction set is not yet validated."
+  },
+  "preview_sheet": "assets/standard-preview-sheet.png"
+}
