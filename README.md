@@ -1,23 +1,14 @@
-# 小蓝 · 智能伙伴技能包
+# 小蓝 · 智能伙伴 v1.0.0
 
-给其他 AI 窗口复用的小蓝形象：蓝发、橙花夹、鱼尾和写着 **Claude** 的工牌。工牌是角色设计，不代表运行的模型。
+[下载完整技能包 ZIP](xiaolan-companion-v1.0.0.zip) · [给 AI 的技能说明](SKILL.md) · [素材清单](companion.json)
 
-**当前状态：** 正面头像和九组动画已可复用。ChatGPT Work 原生伙伴仍缺完整的 16 个朝向贴图，不能拿预览图冒充可安装版本。
+把仓库地址发给支持读取 GitHub 的 AI，让它先读 `SKILL.md`；也可以把 ZIP 作为附件给它。所有 `assets/` 和 `previews/` 路径均指 ZIP 解压后的目录。
 
-## 下载
+蓝发、橙色花夹、小鱼尾，工牌写着 Claude。工牌是角色设计，不代表运行的模型。
 
-[下载通用预览 ZIP](xiaolan-companion-preview.zip)，解压后可读取 `companion.json` 和 `assets/`。如果目标 AI 无法访问 GitHub，可把 ZIP 作为附件发给它。
+- 从 `SKILL.md` 开始，`companion.json` 列出了素材路径。
+- 支持 ChatGPT Work v2 原生伙伴的客户端：可导入 `assets/native/xiaolan-spritesheet-v2.png`，包含九组动作和十六个朝向。
+- 只支持改头像的客户端：用 `assets/avatar.png`。支持自定义动画时可用 `assets/animations/` 的九个 GIF。
+- `previews/` 有 MP4 和两张总览图。不能导入伙伴的窗口不要声称已启用。
 
-## 发给另一个 AI
-
-> 请先读这个仓库根目录的 SKILL.md 和 companion.json，再检查当前窗口支不支持导入自定义伙伴。能导入且有符合要求的正式素材，就按这个平台的方法验证并启用；否则给我可用的头像或动画，不要说已经启用。不改模型，不动其他窗口。
-
-- 能换静态头像：使用 `assets/avatar.png`。
-- 能显示自定义动画：按 `companion.json` 对应的状态加载 GIF。
-- 只能聊天：可以发出素材，但不会改变界面外观。
-
-归档不包含原始拍摄照片、不透明的失败草稿、账号资料或访问凭据。
-
-## 许可
-
-原创技能说明和配置采用 [MIT 许可](LICENSE)。角色图像和动画不在该许可范围内；公开预览不表示授予第三方角色或品牌的权利。
+技能说明和配置采用 MIT；角色图像和动画不在该许可范围内。
