@@ -117,9 +117,49 @@
     }
   },
   "native_chatgpt_work": {
-    "status": "not_ready",
-    "asset": null,
-    "reason": "Final transparent 16-direction set is not yet validated."
+    "status": "validated",
+    "asset": "assets/native/xiaolan-spritesheet-v2.png",
+    "format": "PNG RGBA",
+    "size": [
+      1536,
+      2288
+    ],
+    "cell": [
+      192,
+      208
+    ],
+    "sha256": "7b07c97affe0dcfb9d84209805deb12be75ce8b83079a34bdce9ab616a02c946",
+    "states": [
+      "idle",
+      "running-right",
+      "running-left",
+      "waving",
+      "jumping",
+      "failed",
+      "waiting",
+      "running",
+      "review"
+    ],
+    "look_directions_clockwise": [
+      "000",
+      "022.5",
+      "045",
+      "067.5",
+      "090",
+      "112.5",
+      "135",
+      "157.5",
+      "180",
+      "202.5",
+      "225",
+      "247.5",
+      "270",
+      "292.5",
+      "315",
+      "337.5"
+    ]
   },
-  "preview_sheet": "assets/standard-preview-sheet.png"
+  "version": "1.0.0",
+  "preview": "previews/xiaolan-final-motion.mp4",
+  "download": "xiaolan-companion-v1.0.0.zip"
 }
